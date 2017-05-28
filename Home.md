@@ -1,1 +1,1 @@
-Welcome to the spring-base wiki!
+Welcome to the Patrick BEUGRE wiki for basics projects !
